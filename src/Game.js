@@ -343,7 +343,7 @@ export class Game {
    */
   _updateSpeedMultiplier() {
     if (this._runningElapsed > 7000) {
-      this._speedMultiplier = 6;
+      this._speedMultiplier = 8;
     } else if (this._runningElapsed > 5000) {
       this._speedMultiplier = 4;
     } else if (this._runningElapsed > 3000) {
